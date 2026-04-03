@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Immigration Rurale et Régionale - Canada</title>
+    <!-- Google Fonts pour un rendu Premium -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Décors vectoriels animés pour le fond -->
+    <div class="ambient-background">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Conteneur principal -->
+    <div class="glass-container">
+        <header class="main-header">
+            <div class="top-tools">
+                <button id="theme-toggle" class="btn-tool" onclick="toggleAura()">🌌 Mode Aurore</button>
+            </div>
+            <span class="badge">Officiel 2026</span>
+            <h1>🇨🇦 Cap vers le Canada</h1>
+            <p>Découvrez les programmes actifs d'immigration pour vivre et travailler dans les régions canadiennes.</p>
+        </header>
+
+        <!-- Section des 3 Programmes -->
+        <main class="programs-grid">
+            
+            <!-- Programme 1 : PICA -->
+            <article class="program-card">
+                <div class="card-icon">🌊</div>
+                <h2>Canada Atlantique (PICA)</h2>
+                <p class="subtitle">Le programme permanent pour les provinces maritimes.</p>
+                <div class="card-details" id="pica-details">
+                    <p class="summary">Destiné aux travailleurs qualifiés souhaitant vivre à Terre-Neuve, l'Île-du-Prince-Édouard, en Nouvelle-Écosse ou au Nouveau-Brunswick.</p>
+                    <ul class="requirements-list">
+                        <li><span>📍</span> Vous devez résider dans l'une des 4 provinces.</li>
+                        <li><span>💼</span> Une offre d'emploi d'un employeur désigné est obligatoire.</li>
+                        <li><span>📈</span> Voie rapide pour combler les pénuries locales.</li>
+                    </ul>
+                    <!-- Lien IRCC vérifié, SANS target _blank selon le prompt -->
+                    <a href="https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/programme-immigration-atlantique.html" class="btn-ircc">🌐 Portail Officiel PICA</a>
+                </div>
+                <button class="btn-toggle" onclick="toggleDetails('pica-details')">
+                    Voir les détails <span class="arrow">▼</span>
+                </button>
+            </article>
+
+            <!-- Programme 2 : RCIP -->
+            <article class="program-card">
+                <div class="card-icon">🌲</div>
+                <h2>Communautés Rurales (PPICR)</h2>
+                <p class="subtitle">L'initiative pour repeupler les petites villes du Canada.</p>
+                <div class="card-details" id="rcip-details">
+                    <p class="summary">Ce programme relie directement les candidats à l'immigration aux communautés rurales en manque cruel de main-d'œuvre.</p>
+                    <ul class="requirements-list">
+                        <li><span>📍</span> Concerne de multiples municipalités à travers le Canada.</li>
+                        <li><span>💼</span> Exige une "recommandation" officielle de la ville ciblée.</li>
+                        <li><span>📈</span> Vise prioritairement la santé et la construction.</li>
+                    </ul>
+                    <!-- Lien IRCC vérifié, SANS target _blank selon le prompt -->
+                    <a href="https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/pilotes-rurale-franco/immigration-rurale.html" class="btn-ircc">🌐 Portail Officiel PPICR</a>
+                </div>
+                <button class="btn-toggle" onclick="toggleDetails('rcip-details')">
+                    Voir les détails <span class="arrow">▼</span>
+                </button>
+            </article>
+
+            <!-- Programme 3 : FIP -->
+            <article class="program-card">
+                <div class="card-icon">🗣️</div>
+                <h2>Immigration Francophone (PPICF)</h2>
+                <p class="subtitle">Soutenir le bilinguisme hors de la province du Québec.</p>
+                <div class="card-details" id="fip-details">
+                    <p class="summary">Ce nouveau pilier garantit la vitalité des communautés francophones en situation minoritaire partout au pays.</p>
+                    <ul class="requirements-list">
+                        <li><span>📍</span> Cible les villes francophones hors-Québec.</li>
+                        <li><span>🗣️</span> Maîtrise prouvée de la langue française obligatoire.</li>
+                        <li><span>📈</span> Critères potentiellement assouplis face à la forte demande de bilingues.</li>
+                    </ul>
+                    <a href="https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/pilotes-rurale-franco/immigration-franco.html" class="btn-ircc">🌐 Portail Officiel PPICF</a>
+                </div>
+                <button class="btn-toggle" onclick="toggleDetails('fip-details')">
+                    Voir les détails <span class="arrow">▼</span>
+                </button>
+            </article>
+
+            <!-- Programme 4 : Entrée Express -->
+            <article class="program-card">
+                <div class="card-icon">⚡</div>
+                <h2>Entrée Express</h2>
+                <p class="subtitle">Le système rapide pour les travailleurs qualifiés.</p>
+                <div class="card-details" id="ee-details">
+                    <p class="summary">C'est la voie principale et la plus rapide du Canada pour l'immigration économique basée sur un système de points (SCG).</p>
+                    <ul class="requirements-list">
+                        <li><span>📍</span> Valable partout au Canada (hors Québec).</li>
+                        <li><span>💼</span> Évalue l'âge, l'éducation, l'expérience et la langue.</li>
+                        <li><span>📈</span> Tirages réguliers avec des bassins de candidats.</li>
+                    </ul>
+                    <a href="https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express.html" class="btn-ircc">🌐 Portail Entrée Express</a>
+                </div>
+                <button class="btn-toggle" onclick="toggleDetails('ee-details')">
+                    Voir les détails <span class="arrow">▼</span>
+                </button>
+            </article>
+
+            <!-- Programme 5 : Candidats des provinces -->
+            <article class="program-card">
+                <div class="card-icon">🍁</div>
+                <h2>Candidats des Provinces (PCP)</h2>
+                <p class="subtitle">Pour ceux qui ciblent une province spécifique.</p>
+                <div class="card-details" id="pcp-details">
+                    <p class="summary">Ce programme est dédié aux travailleurs qui ont les compétences, la formation et l'expérience requises par une province en particulier.</p>
+                    <ul class="requirements-list">
+                        <li><span>📍</span> Chaque province a ses propres critères.</li>
+                        <li><span>💼</span> Nécessite d'être "désigné" par la province.</li>
+                        <li><span>📈</span> Excellente alternative si Entrée Express est insuffisant.</li>
+                    </ul>
+                    <a href="https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/candidats-provinces.html" class="btn-ircc">🌐 Portail Officiel PCP</a>
+                </div>
+                <button class="btn-toggle" onclick="toggleDetails('pcp-details')">
+                    Voir les détails <span class="arrow">▼</span>
+                </button>
+            </article>
+
+        </main>
+
+        <!-- NOUVELLE SECTION : Feuille de Route Interactive -->
+        <section class="roadmap-section">
+            <h2>🧭 Ma Feuille de Route</h2>
+            <div class="roadmap-grid">
+                <div class="roadmap-item">
+                    <input type="checkbox" id="step1" onchange="updateProgress()">
+                    <label for="step1">Évaluation des diplômes (EDE)</label>
+                </div>
+                <div class="roadmap-item">
+                    <input type="checkbox" id="step2" onchange="updateProgress()">
+                    <label for="step2">Test de langue (TEF / TCF / IELTS)</label>
+                </div>
+                <div class="roadmap-item">
+                    <input type="checkbox" id="step3" onchange="updateProgress()">
+                    <label for="step3">Traduction du CV (Format Canadien)</label>
+                </div>
+                <div class="roadmap-item">
+                    <input type="checkbox" id="step4" onchange="updateProgress()">
+                    <label for="step4">Preuve de fonds suffisants</label>
+                </div>
+            </div>
+            <div class="progress-bar-container">
+                <div id="progress-fill" class="progress-fill"></div>
+                <span id="progress-text">0% complété</span>
+            </div>
+        </section>
+
+        <!-- NOOUVELLE SECTION : Calculateur de Budget Économique -->
+        <section class="budget-calculator">
+            <h2>💰 Prévisionnel Financier</h2>
+            <p>Estimez les frais de base pour votre projet d'immigration (frais IRCC + tests).</p>
+            <div class="budget-grid">
+                <div class="budget-item">
+                    <label>Nombre d'adultes :</label>
+                    <input type="number" id="adult-count" value="1" min="1" oninput="calculateBudget()">
+                </div>
+                <div class="budget-item">
+                    <label>Nombre d'enfants :</label>
+                    <input type="number" id="child-count" value="0" min="0" oninput="calculateBudget()">
+                </div>
+                <div class="budget-item checkbox-group">
+                    <input type="checkbox" id="ede-check" onchange="calculateBudget()">
+                    <label for="ede-check">Évaluation des diplômes (EDE)</label>
+                </div>
+                <div class="budget-item checkbox-group">
+                    <input type="checkbox" id="test-check" onchange="calculateBudget()">
+                    <label for="test-check">Test de Langue (TEF/IELTS)</label>
+                </div>
+            </div>
+            <div class="budget-summary">
+                <div class="cost-bubble">
+                    <span class="label">Estimation Totale (CAD) :</span>
+                    <span id="total-budget" class="amount">0 $</span>
+                </div>
+                <p class="disclaimer">* Prix indicatifs basés sur les tarifs IRCC 2024 (1 525 $/adulte, 260 $/enfant + frais tiers).</p>
+                <a href="https://ircc.canada.ca/francais/information/frais/bareme.asp" class="btn-ircc" style="max-width: 300px; margin: 1.5rem auto;">📊 Liste officielle des frais (IRCC)</a>
+            </div>
+        </section>
+
+        <!-- NOOUVELLE SECTION : Glossaire Express -->
+        <section class="glossary-section">
+            <h2>📖 Le Lexique de l'Immigrant</h2>
+            <p>Comprendre la bibliothèque de l'immigration sans s'y perdre.</p>
+            <div class="glossary-grid">
+                <div class="glossary-item" onclick="toggleGlossary(this)">
+                    <h3>EDE <span class="plus">+</span></h3>
+                    <p class="definition"><strong>Évaluation des Diplômes d'Études</strong> : Obligatoire pour prouver que vos diplômes étrangers valent l'équivalent canadien.</p>
+                </div>
+                <div class="glossary-item" onclick="toggleGlossary(this)">
+                    <h3>NCLC <span class="plus">+</span></h3>
+                    <p class="definition"><strong>Niveaux de Compétence Linguistique Canadiens</strong> : L'échelle utilisée pour mesurer votre français ou anglais (0 à 12).</p>
+                </div>
+                <div class="glossary-item" onclick="toggleGlossary(this)">
+                    <h3>CNP <span class="plus">+</span></h3>
+                    <p class="definition"><strong>Classification Nationale des Professions</strong> : Le code qui définit votre métier selon le système canadien.</p>
+                </div>
+            </div>
+            <a href="https://www.canada.ca/fr/services/immigration-citoyennete/centre-aide/glossaire.html" class="btn-ircc" style="max-width: 300px; margin: 2rem auto;">📖 Glossaire Officiel Complet (IRCC)</a>
+        </section>
+
+        <!-- Séparateur -->
+        <hr class="glass-divider">
+
+        <!-- Section Quiz d'Éligibilité -->
+        <section class="eligibility-quiz">
+            <h2>🎯 L'outil de diagnostic</h2>
+            <p>Quel est le meilleur chemin pour vous ? Découvrez-le en 2 clics.</p>
+            
+            <div class="quiz-interface">
+                <!-- Question 1 -->
+                <div id="q1" class="quiz-step">
+                    <h3>1. Avez-vous une offre d'emploi formelle d'un employeur canadien désigné (hors grandes agglomérations) ?</h3>
+                    <div class="quiz-actions">
+                        <button class="btn-choice yes" onclick="handleQuiz('emploi', true)">✓ Oui, j'ai une offre</button>
+                        <button class="btn-choice no" onclick="handleQuiz('emploi', false)">✕ Non, pas encore</button>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div id="q2" class="quiz-step hidden">
+                    <h3>2. Maîtrisez-vous couramment la langue française (niveau NCLC 5 ou plus) ?</h3>
+                    <div class="quiz-actions">
+                        <button class="btn-choice yes" onclick="handleQuiz('francais', true)">✓ Oui, je suis francophone</button>
+                        <button class="btn-choice no" onclick="handleQuiz('francais', false)">✕ Non, je parle plutôt anglais</button>
+                    </div>
+                </div>
+
+                <!-- Résultat -->
+                <div id="quiz-result" class="quiz-step result hidden">
+                    <div class="icon-result">🏆</div>
+                    <h3>Notre recommandation :</h3>
+                    <p id="result-message">Le système calcule...</p>
+                    <button class="btn-reset" onclick="resetQuiz()">Recommencer le diagnostic</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
